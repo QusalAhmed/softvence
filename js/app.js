@@ -238,7 +238,7 @@ document.addEventListener('DOMContentLoaded', function() {
   document.querySelectorAll('.hero-btn, .cta-btn').forEach(button => {
     button.addEventListener('click', function() {
       console.log('Button clicked:', this.textContent);
-      // Add your custom action here
+      // Custom action goes here
     });
   });
 });
